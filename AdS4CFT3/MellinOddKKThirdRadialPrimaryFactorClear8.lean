@@ -1,0 +1,4 @@
+import AdS4CFT3.MellinOddKKThirdRadialPrimaryFactorClear8Part8
+import AdS4CFT3.MellinOddKKThirdRadialPrimaryFactorClear8Part9
+import AdS4CFT3.MellinOddKKThirdRadialPrimaryFactorClear8Part10
+/-! Re-export the original independently factored denominator identities. -/

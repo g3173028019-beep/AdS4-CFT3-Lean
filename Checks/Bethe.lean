@@ -1,0 +1,4 @@
+import AdS4CFT3.TwistedFlavorDoubleCoverFixedSum
+
+#check AdS4CFT3.Twisted.AlgebraicBethe.Flavor.AllVacua.DoubleCover.exact_fixed_sector_sum
+#print axioms AdS4CFT3.Twisted.AlgebraicBethe.Flavor.AllVacua.DoubleCover.exact_fixed_sector_sum

@@ -1,0 +1,37 @@
+import AdS4CFT3.MellinOddKKTwist29Charge7Depth11Band0
+import AdS4CFT3.MellinOddKKTwist29Charge7Depth11Band1
+import AdS4CFT3.MellinOddKKTwist29Charge7Depth11Band2
+import AdS4CFT3.MellinOddKKTwist29Charge7Depth11Band4
+import AdS4CFT3.MellinOddKKTwist29Charge7Depth11Band6
+import AdS4CFT3.MellinOddKKTwist29Charge7Depth11Band9
+/-!
+# Assemble the complete τ=29, p=7, (q,l)=(11,0) physical residual
+
+Every band is its own already proved contribution. The endpoint
+checks only the q+1-term source, absolute Ward head, and rational
+sum. None of the certified ancestor traces is evaluated again.
+-/
+namespace AdS4CFT3.MellinOddKKTwist29Charge7Depth11
+open MellinOddKKTwist29SourceGrid (next7 row7)
+open MellinOddKKClosedTrialRows (trial)
+open MellinOddKKClosedRadialBands (band trial_band)
+set_option maxHeartbeats 40000000
+set_option maxRecDepth 140000
+theorem original:trial next7 7 11 0=row7 11:=by
+  rw [trial_band]
+  have H:band next7 7 11 0 0 1 + band next7 7 11 0 1 1 + band next7 7 11 0 2 2 + band next7 7 11 0 4 2 + band next7 7 11 0 6 3 + band next7 7 11 0 9 2=band next7 7 11 0 0 11:=by
+    rw [←MellinOddKKClosedRadialBands.append next7 7 11 0 0 1 1,
+      ←MellinOddKKClosedRadialBands.append next7 7 11 0 0 2 2,
+      ←MellinOddKKClosedRadialBands.append next7 7 11 0 0 4 2,
+      ←MellinOddKKClosedRadialBands.append next7 7 11 0 0 6 3,
+      ←MellinOddKKClosedRadialBands.append next7 7 11 0 0 9 2]
+  rw [←H,MellinOddKKTwist29Charge7Depth11Band0.measured,
+    MellinOddKKTwist29Charge7Depth11Band1.measured,
+    MellinOddKKTwist29Charge7Depth11Band2.measured,
+    MellinOddKKTwist29Charge7Depth11Band4.measured,
+    MellinOddKKTwist29Charge7Depth11Band6.measured,
+    MellinOddKKTwist29Charge7Depth11Band9.measured]
+  decide +kernel
+
+#print axioms original
+end AdS4CFT3.MellinOddKKTwist29Charge7Depth11

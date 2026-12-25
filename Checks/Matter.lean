@@ -1,0 +1,4 @@
+import AdS4CFT3.M2ActualLocalizedTraceDiagonalRadical
+
+#check AdS4CFT3.M2ActualLocalizedTraceDiagonalRadical.actual_localized_radical_iff_diagonal
+#print axioms AdS4CFT3.M2ActualLocalizedTraceDiagonalRadical.actual_localized_radical_iff_diagonal

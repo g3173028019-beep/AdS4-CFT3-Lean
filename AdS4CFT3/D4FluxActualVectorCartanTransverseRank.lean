@@ -1,0 +1,50 @@
+import AdS4CFT3.D4FluxActualVectorCartanRankCore
+import AdS4CFT3.D4FluxActualVectorCartanNormalSection
+
+/-! # Genuine transverse harmonic vector full-Cartan rank
+
+The original homogeneous harmonic vector divergence is
+surjective onto the original scalar harmonic degree one
+lower. On its genuine divergence-free kernel, the actual
+normal contraction is surjective onto the scalar harmonic
+degree one higher, by the literal normalized derivative
+of that scalar harmonic. Both maps are equivariant for
+the original four real plane rotations. Thus the actual
+transverse harmonic vector rank, including all four
+independent finite weights, follows from those two true
+physical exact sequences and the actual scalar slot ranks.
+This is an independent true coexact-vector geometry route.
+-/
+noncomputable section
+namespace AdS4CFT3.D4FluxActualVectorCartanTransverseRank
+open D4FluxActualTensorCartanPhysicalActions
+open D4FluxActualTensorCartanReynolds (FourCircle Equivariant jointFixed)
+open D4FluxActualTensorCartanJointRank (kerFour joint_rank_add)
+open D4FluxActualTensorCartanRankSequence (hs hv)
+open D4FluxActualTensorCartanSlotRank (vectorShift vector_joint_rank)
+open D4FluxActualTensorCartanContractions (actual_plane_vector_normal)
+open D4FluxActualTensorVectorHarmonic
+open D4FluxActualTensorRankMaps
+open D4FluxActualTensorRankMapInstances
+open D4FluxActualTensorHarmonicCoordinates
+open D4FluxActualTensorPolynomialTT
+open D4FluxActualAmbientExteriorForms (P)
+open D4FluxAmbientFormOscillator (Axis)
+set_option backward.isDefEq.respectTransparency false
+set_option maxHeartbeats 130000
+
+abbrev VD_div_zero:=D4FluxActualVectorCartanNormalSection.VD_div_zero
+abbrev vectorNormalMap:=D4FluxActualVectorCartanNormalSection.vectorNormalMap
+abbrev actual_vector_normal_surj:=D4FluxActualVectorCartanNormalSection.actual_vector_normal_surj
+abbrev actual_vector_normal_equivariant:=D4FluxActualVectorCartanNormalSection.actual_vector_normal_equivariant
+abbrev Transverse:=D4FluxActualVectorCartanNormalSection.Transverse
+abbrev transverseFour:=D4FluxActualVectorCartanNormalSection.transverseFour
+abbrev actual_transverse_constraints:=D4FluxActualVectorCartanNormalSection.actual_transverse_constraints
+
+abbrev transRank:=D4FluxActualVectorCartanRankCore.transRank
+abbrev exact_transverse_joint_rank:=D4FluxActualVectorCartanRankCore.exact_transverse_joint_rank
+abbrev exact_transverse_shifted_rank:=D4FluxActualVectorCartanRankCore.exact_transverse_shifted_rank
+
+end D4FluxActualVectorCartanTransverseRank
+#print axioms AdS4CFT3.D4FluxActualVectorCartanTransverseRank.actual_vector_normal_surj
+#print axioms AdS4CFT3.D4FluxActualVectorCartanTransverseRank.exact_transverse_shifted_rank

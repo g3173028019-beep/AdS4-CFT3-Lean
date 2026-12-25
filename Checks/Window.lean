@@ -1,0 +1,4 @@
+import AdS4CFT3.MellinOddKKSixthPhysicalWindows
+
+#check AdS4CFT3.MellinOddKKSixthPhysicalWindows.calibrated
+#print axioms AdS4CFT3.MellinOddKKSixthPhysicalWindows.calibrated

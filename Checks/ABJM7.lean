@@ -1,0 +1,4 @@
+import AdS4CFT3.TwistedABJMActualTripledGenericShapeWorkOpen
+
+#check AdS4CFT3.Twisted.CyclicSector.GeneralEscape.actual_generic_independent_shape_work_failure
+#print axioms AdS4CFT3.Twisted.CyclicSector.GeneralEscape.actual_generic_independent_shape_work_failure

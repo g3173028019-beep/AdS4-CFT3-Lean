@@ -1,0 +1,4 @@
+import AdS4CFT3.DiskQESCovariantRadialJacobiFeedbackClassical
+
+#check AdS4CFT3.DiskQES.Covariant.SmallActualCovariantRadialSolution.feedback_actual_mode_strong_uv
+#print axioms AdS4CFT3.DiskQES.Covariant.SmallActualCovariantRadialSolution.feedback_actual_mode_strong_uv

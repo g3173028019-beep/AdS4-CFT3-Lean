@@ -1,0 +1,120 @@
+import AdS4CFT3.MellinOddKKTwentyThreeSourceGrid
+/-!
+# τ=25: new physical-source candidate diagonals
+
+These exact rationals come from the closed incoming source and
+actual even-collinear radial pivots. Individual kernel receipts
+and complete triangle proofs occur in separate modules.
+-/
+namespace AdS4CFT3.MellinOddKKTwist25SourceGrid
+open MellinOddKKTwentyOneSourceGrid (Grid insert)
+
+/-- Literal evaluation of the established sixth triangle at p=11. -/
+def at11:Grid
+  | 0,0=>1
+  | 0,1=>143/63
+  | 0,2=>2431/882
+  | 0,3=>4199/1386
+  | 0,4=>37145/11583
+  | 0,5=>3335/1001
+  | 0,6=>148335/43316
+  | 1,0=>2795/261
+  | 1,1=>485875/19404
+  | 1,2=>1583023/51282
+  | 1,3=>385438807/11251548
+  | 1,4=>119255/3267
+  | 1,5=>12653425/332024
+  | 2,0=>1364974/21483
+  | 2,1=>4964765/32634
+  | 2,2=>85732275/451451
+  | 2,3=>3760758635/17700606
+  | 2,4=>824912250/3622619
+  | 3,0=>1566877/5698
+  | 3,1=>12706456625/18923058
+  | 3,2=>9757419467/11519442
+  | 3,3=>11169510125/11703846
+  | 4,0=>832263850/860139
+  | 4,1=>1618933709650/673887357
+  | 4,2=>218641409245150/71499631203
+  | 5,0=>27733810574/9461529
+  | 5,1=>32645783111867/4421545821
+  | 6,0=>1061841362443780/134120223237
+  | _,_=>0
+
+/-- New exact Ward diagonal at charge 11; no loop data entered its computation. -/
+def row11:ℕ→ℚ
+  | 0=>365893/104652
+  | 1=>80348125/2043468
+  | 2=>1126437111/4717636
+  | 3=>11629846075/11312532
+  | 4=>932154068678950/268901713773
+  | 5=>316304500966290/33393023279
+  | 6=>41210159528033750/2040489475101
+  | 7=>203036790849542/10404187101
+  | _=>0
+abbrev next11:=insert 7 at11 row11
+
+/-- New exact Ward diagonal at charge 9; no loop data entered its computation. -/
+def row9:ℕ→ℚ
+  | 0=>5291/1615
+  | 1=>213185786/6933195
+  | 2=>1385644975/8684739
+  | 3=>15748173166/26268655
+  | 4=>19835058631/10985310
+  | 5=>10136735458928/2222328213
+  | 6=>1968392497687128/201738016669
+  | 7=>220397333622167600/13136704967799
+  | 8=>45891418790350562/3457027623105
+  | _=>0
+abbrev next9:=insert 8 MellinOddKKTwentyThreeSourceGrid.next9 row9
+
+/-- New exact Ward diagonal at charge 7; no loop data entered its computation. -/
+def row7:ℕ→ℚ
+  | 0=>19721/6650
+  | 1=>132428439/5991650
+  | 2=>274324253/2910230
+  | 3=>3139296875/10507462
+  | 4=>3835727192781/4938507140
+  | 5=>148333771067/85441300
+  | 6=>904118908999644/265444758775
+  | 7=>48304436847324876/8271258683429
+  | 8=>68056975278493125/8271258683429
+  | 9=>10304592564836713/1915122473635
+  | _=>0
+abbrev next7:=insert 9 MellinOddKKTwentyThreeSourceGrid.next7 row7
+
+/-- New exact Ward diagonal at charge 5; no loop data entered its computation. -/
+def row5:ℕ→ℚ
+  | 0=>1763/693
+  | 1=>3134122/226575
+  | 2=>333254493/7275575
+  | 3=>4422298682/37747395
+  | 4=>252450224975/997780014
+  | 5=>12141925191/25196465
+  | 6=>279170960567/337405950
+  | 7=>2577109764978736/1998961550775
+  | 8=>43375943192634/24114456803
+  | 9=>990579405475300/472359653847
+  | 10=>319696907693562542/281053994038965
+  | _=>0
+abbrev next5:=insert 10 MellinOddKKTwentyThreeSourceGrid.next5 row5
+
+/-- New exact Ward diagonal at charge 3; no loop data entered its computation. -/
+def row3:ℕ→ℚ
+  | 0=>45/23
+  | 1=>233495/36729
+  | 2=>15971161/1078497
+  | 3=>407690019/14260127
+  | 4=>587664823105/12064067442
+  | 5=>75493987075/997780014
+  | 6=>891312885/8176966
+  | 7=>81186988349/553345758
+  | 8=>14713489873322/79958462031
+  | 9=>1316080414811790/6245644311977
+  | 10=>11476280002999330/56210798807793
+  | 11=>118383165497322310/1292848372579239
+  | _=>0
+abbrev next3:=insert 11 MellinOddKKTwentyThreeSourceGrid.next3 row3
+
+
+end AdS4CFT3.MellinOddKKTwist25SourceGrid

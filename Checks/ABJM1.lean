@@ -1,0 +1,4 @@
+import AdS4CFT3.TwistedABJMActualSplitAllRankBetheExistence
+
+#check AdS4CFT3.Twisted.CyclicSector.GeneralEscape.actual_split_all_rank_active_bethe
+#print axioms AdS4CFT3.Twisted.CyclicSector.GeneralEscape.actual_split_all_rank_active_bethe

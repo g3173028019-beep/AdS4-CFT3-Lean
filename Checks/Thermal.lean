@@ -1,0 +1,4 @@
+import AdS4CFT3.HydroElectricRNFiniteKHotFrobeniusSpecialTipFourth
+
+#check AdS4CFT3.Planar.Hydro.FiniteKStability.HotFrobenius.normalized_global_fourth
+#print axioms AdS4CFT3.Planar.Hydro.FiniteKStability.HotFrobenius.normalized_global_fourth

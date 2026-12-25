@@ -1,0 +1,6 @@
+import AdS4CFT3.TwistedABJMActualCP45SelectedTransfer
+
+#check AdS4CFT3.Twisted.CyclicSector.GeneralEscape.cp45_literal_handle_eq
+#print axioms AdS4CFT3.Twisted.CyclicSector.GeneralEscape.cp45_literal_handle_eq
+#check AdS4CFT3.Twisted.CyclicSector.GeneralEscape.actual_cp45_literal_absolute_selected_transfer
+#print axioms AdS4CFT3.Twisted.CyclicSector.GeneralEscape.actual_cp45_literal_absolute_selected_transfer

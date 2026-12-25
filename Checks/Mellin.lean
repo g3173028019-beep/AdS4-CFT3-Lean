@@ -1,0 +1,4 @@
+import AdS4CFT3.MellinOddKKThirdRadialActualFormula
+
+#check AdS4CFT3.MellinOddKKThirdRadialActualFormula.absolute
+#print axioms AdS4CFT3.MellinOddKKThirdRadialActualFormula.absolute
