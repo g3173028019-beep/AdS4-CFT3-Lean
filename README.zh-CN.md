@@ -1,6 +1,6 @@
-# AdS₄/CFT₃ 的 Lean 形式化
+![AdS₄/CFT₃ in Lean](docs/cover.png)
 
-[English](README.md) · [定理导读](docs/Reading-guide.md)
+[English](README.md)　·　[AdS/CFT 总览](https://github.com/g3173028019-beep/AdS-CFT-Lean/blob/main/README.zh-CN.md)　·　[定理导读](docs/Reading-guide.md)　·　[共用数学模块](https://github.com/g3173028019-beep/AdS-CFT-Lean/blob/main/docs/Shared.md)　·　[AdS₅/CFT₄ ↗](https://github.com/g3173028019-beep/AdS5-CFT4-Lean/blob/main/README.zh-CN.md)
 
 这个项目用 Lean 4 研究 AdS₄/CFT₃ 对应中的具体数学问题，覆盖 ABJM、大秩极限、有限秩算符、热响应、引力扰动、纠缠和 Mellin 振幅。项目使用了 AI 辅助推导与编程。**完整的非微扰 AdS/CFT 对偶仍是开放问题。**
 

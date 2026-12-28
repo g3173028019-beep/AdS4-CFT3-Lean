@@ -1,6 +1,6 @@
-# AdS₄/CFT₃ in Lean
+![AdS₄/CFT₃ in Lean](docs/cover.png)
 
-[中文](README.zh-CN.md) · [Theorem guide](docs/Reading-guide.md)
+[中文](README.zh-CN.md)　·　[AdS/CFT hub](https://github.com/g3173028019-beep/AdS-CFT-Lean)　·　[Theorem guide](docs/Reading-guide.md)　·　[Shared mathematics](https://github.com/g3173028019-beep/AdS-CFT-Lean/blob/main/docs/Shared.md)　·　[AdS₅/CFT₄ ↗](https://github.com/g3173028019-beep/AdS5-CFT4-Lean)
 
 An AI-assisted Lean 4 library for mathematical results in the AdS₄/CFT₃ correspondence. It connects selected questions about ABJM vacua and protected operators with calculations in gravitational perturbation theory, charged response, entanglement and Mellin amplitudes. Each result has a precise domain. **The library does not prove the full nonperturbative duality.**
 
@@ -12,7 +12,7 @@ An AI-assisted Lean 4 library for mathematical results in the AdS₄/CFT₃ corr
 
 For two charged states compared at the same temperature and nonzero momentum, where can their electric absorption spectra coincide? In the response problem defined here, two vanishing moments and a positive high-frequency tail force two distinct crossings. The [analytic criterion](AdS4CFT3/HydroElectricRNTwoMomentCrossing.lean) separates the sign argument from the [physical application](AdS4CFT3/HydroElectricRNSecondSignedMoment.lean).
 
-Using the pinned toolchain, Mathlib cache:
+With the pinned toolchain, run the following commands from the repository root.
 
 ```sh
 lake exe cache get
@@ -20,7 +20,7 @@ lake build +AdS4CFT3.HydroElectricRNSecondSignedMoment
 lake env lean Checks/Response.lean
 ```
 
-The last command prints the declaration type and the axioms Lean reports. To check only the manifest, run `python3 tools/check.py`.
+The last command prints the declaration type and the axioms Lean reports. To verify the file manifest from the repository root with GNU coreutils, run `sha256sum -c SHA256SUMS`.
 
 ## Explore six directions
 
